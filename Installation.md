@@ -13,8 +13,8 @@ This step-by-step guide will walk you through the process of setting up the LL-M
 
 You can choose between two setup methods based on your needs:
 
-- **LL-Mesh Services Only**: For users who only need the core LL-Mesh services, this option allows for a straightforward `pip` installation without example applications, enabling quick access to core functionalities.
-- **Full Example Setup**: Ideal for those looking to explore the full capabilities of LL-Mesh, this setup includes example applications and tools, along with necessary dependencies and configuration steps to get the complete environment up and running.
+1) **LL-Mesh Services Only**: For users who only need the core LL-Mesh services, this option allows for a straightforward `pip` installation without example applications, enabling quick access to core functionalities.
+2) **Full Example Setup**: Ideal for those looking to explore the full capabilities of LL-Mesh, this setup includes example applications and tools, along with necessary dependencies and configuration steps to get the complete environment up and running.
 
 ---
 
