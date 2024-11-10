@@ -7,11 +7,11 @@ This step-by-step guide will walk you through the process of setting up the LL-M
 ### General Requirements
 
 - **Python Version**: LL-Mesh requires Python ^3.11.8. Ensure you have the correct version installed, which can be downloaded from the [official Python website](https://www.python.org/downloads/release/python-3118/).
-- **API Key**: Set your ChatGPT API key by assigning it to the `OPENAI_API_KEY` environment variable.
+- **API Key**: Set your LLM API key, for instance for ChatGPT by assigning it to the `OPENAI_API_KEY` environment variable.
 
-## Installation Options
+# Installation Options
 
-### Option 1: Install LL-Mesh Services Only
+## Option 1: Install LL-Mesh Services Only
 
 If you only need the core LL-Mesh services without the example applications, you can install them directly via `pip`:
 
@@ -21,10 +21,10 @@ If you only need the core LL-Mesh services without the example applications, you
 
 After installation, refer to the [Usage Guide](https://github.com/HewlettPackard/llmesh/wiki/Usage#using-library-services) for instructions on using platform services.
 
-### Option 2: Full Example Setup
+## Option 2: Full Example Setup
 If you want to install the full LL-Mesh setup, including example applications, follow these steps:
 
-#### Step 1: Clone the Repository
+### Step 1: Clone the Repository
 
 First, clone the project repository to your local machine using Git:
 
@@ -33,7 +33,7 @@ git clone https://github.com/HewlettPackard/llmesh
 cd athon
 ```
 
-#### Step 2: Set Up the Virtual Environment
+### Step 2: Set Up the Virtual Environment
 
 Create and activate a virtual environment for the project:
 
@@ -45,7 +45,7 @@ source .venv/bin/activate
 
 This will create a new virtual environment in the directory `.venv` and activate it.
 
-#### Step 3: Install Dependencies
+### Step 3: Install Dependencies
 
 Install the necessary project dependencies using Poetry:
 
@@ -61,7 +61,7 @@ pip install "path/to/ll_mesh-0.1.0-py3-none-any.whl[all]"
 
 All dependencies are specified in the `pyproject.toml` file.
 
-#### Step 4: Set Up Environment Variables
+### Step 4: Set Up Environment Variables
 
 Configure the required environment variables for the reasoning engine and other services:
 
@@ -74,10 +74,15 @@ Configure the required environment variables for the reasoning engine and other 
 2. Add the following lines at the end of the file:
 
    ```bash
+   export OPENAI_API_KEY=[Your OpenAI API Key]
+   export GOOGLE_API_KEY=[Your Google Gemini API Key]
+   export ANTHROPIC_API_KEY=[Your Anthropic Claude API Key]
+   export MISTRAL_API_KEY=[Your Mistral API Key]
+   export NVIDIA_API_KEY=[Your NVIDIA API Key]
+   export TAVILY_API_KEY=[Your Tavily API Key]
    export HPE_DEPLOYMENT=[Your HPE Deployment]
    export HPE_API_KEY=[Your HPE API Key]
    export HPE_ENDPOINT=[Your HPE Endpoint]
-   export OPENAI_API_KEY=[Your OpenAI API Key]
    ```
 
    Replace the bracketed sections with your actual keys and endpoints. Note that you should set `HPE_*` variables if you use ChatHPE and `OPENAI_API_KEY` if you use ChatGPT (look [Usage Guide](https://github.com/HewlettPackard/llmesh/wiki/Usage#configuring-the-llm-model-for-different-environments) for details).
@@ -89,7 +94,7 @@ Configure the required environment variables for the reasoning engine and other 
    source .venv/bin/activate
    ```
 
-#### Step 5: Data Preparation
+### Step 5: Data Preparation
 
 Two example tools require additional data that is not included in the Git repository to function properly:
 
@@ -98,7 +103,7 @@ Two example tools require additional data that is not included in the Git reposi
 
 Follow the steps below to prepare the necessary data for each tool.
 
-##### Step 5a: Tool Analyzer
+#### Step 5a: Tool Analyzer
 
 1. **Create Data Directory**  
    First, create the required data folder for the `tool_analyzer`:
@@ -115,7 +120,7 @@ Follow the steps below to prepare the necessary data for each tool.
    wget -O ./examples/tool_analyzer/data/GlobalLandTemperaturesByCountry.csv https://github.com/gindeleo/climate/raw/master/GlobalLandTemperaturesByCountry.csv
    ```
 
-##### Step 5b: Tool RAG
+#### Step 5b: Tool RAG
 
 1. **Create Data Directory**  
    Similarly, create the data folder for the `tool_rag`:
@@ -166,7 +171,7 @@ Follow the steps below to prepare the necessary data for each tool.
        load_files: false
    ```
 
-##### Step 5c: Tool Agents Example
+#### Step 5c: Tool Agents Example
 
 1. **Download and Prepare the API Files**  
    First, download the API YAML files from the repository at [https://github.com/jdegre/5GC_APIs](https://github.com/jdegre/5GC_APIs). Extract the downloaded `.zip` file into the `./examples/tool_agents/data/` directory. For example, if you download the `5GC_APIs-Rel-18` version, extract it to create a folder like:
@@ -182,6 +187,6 @@ Follow the steps below to prepare the necessary data for each tool.
    path: examples/tool_agents/data/5GC_APIs-Rel-18/
    ```
 
-### Finalizing Installation
+## Finalizing Installation
 
 After completing the above steps, your project environment should be set up and ready to go. 
