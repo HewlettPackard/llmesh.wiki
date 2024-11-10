@@ -152,7 +152,7 @@ print(f"Logger Name: {logger_config['name']}, Log File: {logger_config['log_file
 
 ## Tool Management Services
 
-Tool management services are a crucial part of the LL-Mesh platform, providing the capabilities to transform code functions into fully-fledged Athon tools and manage them across the platform. These services operate in two key phases:
+Tool management services are a crucial part of the LL-Mesh platform, providing the capabilities to transform code functions into fully-fledged LL-Mesh tools and manage them across the platform. These services operate in two key phases:
 
 1. **Discovery Phase:** During this phase, the server retrieves the Tool Manifest from the client, which contains the tool's description, its function, the function arguments, and optionally an interface schema. The Tool Manifest defines how the tool is structured and provides essential metadata such as the tool's name, function, arguments, and interface. For example:
 
@@ -193,10 +193,10 @@ Tool management services are a crucial part of the LL-Mesh platform, providing t
 
 ### Tool Client Service
 
-The Tool Client Service allows developers to transform any code function into an Athon tool by simply applying a decorator. This service abstracts the complexities of tool integration, enabling developers to quickly convert their functions into reusable tools within the LL-Mesh ecosystem.
+The Tool Client Service allows developers to transform any code function into an LL-Mesh tool by simply applying a decorator. This service abstracts the complexities of tool integration, enabling developers to quickly convert their functions into reusable tools within the LL-Mesh ecosystem.
 
 - **Decorator-Based:** Convert functions into tools by applying a simple decorator.
-- **Seamless Integration:** Once decorated, functions are fully integrated into the Athon platform, ready to be used across different applications and services.
+- **Seamless Integration:** Once decorated, functions are fully integrated into the LL-Mesh platform, ready to be used across different applications and services.
 
 Here's an example of how to use the `AthonTool` decorator to create a simple tool that greets a user. This decorator not only enhances the function by providing additional logic, such as logging and configuration management, but also automatically generates a manifest and creates an endpoint for the tool when used in a web application.
 
@@ -236,7 +236,7 @@ def hello_world(query: str) -> str:
 
 ### Tool Server Service
 
-The Tool Server Service provides the necessary infrastructure to manage and run Athon tools on the platform. It includes capabilities for tool discovery and execution, ensuring that tools are easily accessible and can be run efficiently.
+The Tool Server Service provides the necessary infrastructure to manage and run LL-Mesh tools on the platform. It includes capabilities for tool discovery and execution, ensuring that tools are easily accessible and can be run efficiently.
 
 - **Tool Discovery:** Automatically discover tools within the platform, making them available for use without manual registration.
 - **Execution Management:** Manage the execution of tools, ensuring that they run efficiently and can be accessed by other services as needed.
