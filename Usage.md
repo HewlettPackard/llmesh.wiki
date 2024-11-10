@@ -84,7 +84,7 @@ You can run the tools and web applications individually or use the provided `run
 
 ### Configuring the LLM Model for Different Environments
 
-Depending on whether you are using **ChatGPT**, **ChatHPE** or other models, you will need to set the LLM parameters accordingly in the app and tool configuration files. Below are examples of how to configure the parameters for each environment:
+Depending on whether you are using **ChatGPT** or other models, you will need to set the LLM parameters accordingly in the app and tool configuration files. Below are examples of how to configure the parameters for each environment:
 
 #### For ChatGPT:
 
@@ -99,7 +99,7 @@ Update the configuration file (i.e., `config.yaml`) with the following settings:
   seed: 42
 ```
 
-#### For ChatHPE:
+#### For internal ChatHPE:
 
 Update the configuration file (i.e., `config.yaml`) with the following settings:
 
