@@ -4,7 +4,7 @@ This step-by-step guide will walk you through the process of setting up the LL-M
 
 ### Prerequisites
 
-- Python 3.11.x
+- Python ^3.11.8
 
 Ensure you have the correct version of Python installed on your system. You can download it from the [official Python website](https://www.python.org/downloads/release/python-3118/).
 
