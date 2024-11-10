@@ -18,7 +18,7 @@ LL-Mesh provides a self-service platform with several packages designed to meet 
 You can install the relevant packages using pip from this repository:
 
 ```bash
-pip install 'athon[rag]@git+https://github.com/HewlettPackard/llmesh.git#egg=athon'
+pip install 'llmesh[rag]'
 ```
 
 Once installed, you can import and use the packages in your code. Below is an example that demonstrates how to initialize an LLM model and invoke it:
