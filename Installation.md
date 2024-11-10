@@ -11,6 +11,8 @@ This step-by-step guide will walk you through the process of setting up the LL-M
 
 # Installation Options
 
+---
+
 ## Option 1: Install LL-Mesh Services Only
 
 If you only need the core LL-Mesh services without the example applications, you can install them directly via `pip`:
@@ -20,6 +22,8 @@ If you only need the core LL-Mesh services without the example applications, you
   ```
 
 After installation, refer to the [Usage Guide](https://github.com/HewlettPackard/llmesh/wiki/Usage#using-library-services) for instructions on using platform services.
+
+---
 
 ## Option 2: Full Example Setup
 If you want to install the full LL-Mesh setup, including example applications, follow these steps:
