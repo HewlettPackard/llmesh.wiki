@@ -11,8 +11,6 @@ This step-by-step guide will walk you through the process of setting up the LL-M
 
 # Installation Options
 
----
-
 ## Option 1: Install LL-Mesh Services Only
 
 If you only need the core LL-Mesh services without the example applications, you can install them directly via `pip`:
