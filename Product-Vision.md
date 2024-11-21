@@ -28,11 +28,11 @@ We realize these principles through the capabilities of LL-Mesh, featuring a rob
 
 Each function in our library is implemented using the [Factory Design Pattern](https://github.com/HewlettPackard/llmesh/wiki/Factory-Design-Pattern), which abstracts functionality and standardizes the interface with domain-specific high-level functions. This design ensures consistency and usability across various tools and applications.
 
-![vision_3](https://github.com/user-attachments/assets/0069ec8b-64e0-4165-add2-24607d4d5aac)
+![factory_new](https://github.com/user-attachments/assets/e0578853-bbcc-47ed-87c1-cf01f0c27d19)
 
 LL-Mesh also provides orchestration services, such as an [LLM Reasoning Engine](https://github.com/HewlettPackard/llmesh/wiki/Agent-Services#reasoning-engine) that intelligently routes user requests to the appropriate tools based on their descriptions. This allows for the seamless transformation of any code into a tool by applying a decorator on top of the entry function. It ensures the interoperability and integration of multiple LLM tools within a broader ecosystem, where both developers and non-technical colleagues can collaborate to share their expertise, driving efficiency across teams and the organization.
 
-![vision_4](https://github.com/user-attachments/assets/6f5fcd9e-77f6-4459-9bc5-1c9dcb33c2c8)
+![mesh_new](https://github.com/user-attachments/assets/cba420f0-9ae2-4744-81fc-b36da6fb2016)
 
 ## Ethical and Responsible AI
 
