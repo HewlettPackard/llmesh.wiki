@@ -1,4 +1,4 @@
-In the LL-Mesh platform, Retrieval-Augmented Generation (RAG) is a crucial process that enhances the capabilities of language models by providing them with access to external knowledge. RAG is divided into two main stages: [**Injection**](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide#injection-process) and [**Retrieval**](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide#retrieval-process). Each stage is carefully designed to standardize and optimize the use of data, ensuring that the generated content is both relevant and accurate. The RAG services handle
+In the LAT-Mesh platform, Retrieval-Augmented Generation (RAG) is a crucial process that enhances the capabilities of language models by providing them with access to external knowledge. RAG is divided into two main stages: [**Injection**](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide#injection-process) and [**Retrieval**](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide#retrieval-process). Each stage is carefully designed to standardize and optimize the use of data, ensuring that the generated content is both relevant and accurate. The RAG services handle
 - [Data Extraction](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide#data-extraction)
 - [Data Transformation](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide#data-transformation)
 - [Data Storage](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide#data-storage)
@@ -86,7 +86,7 @@ else:
 
 ## Data Transformation
 
-Data transformation in the RAG process within the LL-Mesh platform involves cleaning, transforming, and enriching data extracted from various sources. This stage prepares the data for loading into storage, ensuring it is optimized for retrieval and use by language models.
+Data transformation in the RAG process within the LAT-Mesh platform involves cleaning, transforming, and enriching data extracted from various sources. This stage prepares the data for loading into storage, ensuring it is optimized for retrieval and use by language models.
 
 ### Example: Data Transformation with CteActionRunner
 
@@ -149,7 +149,7 @@ else:
 
 ## Data Storage
 
-Data storage is a critical component in the RAG process within the LL-Mesh platform. After data has been extracted and transformed, it must be stored efficiently to allow for quick and accurate retrieval during the generation process. The platform supports various storage strategies, including the use of specialized databases such as vector store.
+Data storage is a critical component in the RAG process within the LAT-Mesh platform. After data has been extracted and transformed, it must be stored efficiently to allow for quick and accurate retrieval during the generation process. The platform supports various storage strategies, including the use of specialized databases such as vector store.
 
 ### Example: Data Storage with ChromaCollection
 
@@ -183,7 +183,7 @@ else:
 
 ## Data Loader
 
-The data loader is a crucial component in the RAG process within the LL-Mesh platform. After data has been extracted, transformed, and stored, the final step involves loading this data into the storage system. This ensures that the data is readily available for retrieval and use by language models.
+The data loader is a crucial component in the RAG process within the LAT-Mesh platform. After data has been extracted, transformed, and stored, the final step involves loading this data into the storage system. This ensures that the data is readily available for retrieval and use by language models.
 
 ### Example: Data Loader with ChromaForSentence
 
