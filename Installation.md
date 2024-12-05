@@ -1,26 +1,26 @@
 # Installation Guide
 
-This step-by-step guide will walk you through the process of setting up the LL-Mesh platform on your machine. Whether you're a developer or a non-technical user, we've made the installation process straightforward and easy to follow. By the end of this guide, you will have LL-Mesh fully installed and ready to use, allowing you to start creating and managing your Gen AI tools and applications.
+This step-by-step guide will walk you through the process of setting up the LAT-Mesh platform on your machine. Whether you're a developer or a non-technical user, we've made the installation process straightforward and easy to follow. By the end of this guide, you will have LAT-Mesh fully installed and ready to use, allowing you to start creating and managing your Gen AI tools and applications.
 
 ## Prerequisites
 
 ### General Requirements
 
-- **Python Version**: LL-Mesh requires Python ^3.11.8. Ensure you have the correct version installed, which can be downloaded from the [official Python website](https://www.python.org/downloads/release/python-3118/).
+- **Python Version**: LAT-Mesh requires Python ^3.11.8. Ensure you have the correct version installed, which can be downloaded from the [official Python website](https://www.python.org/downloads/release/python-3118/).
 - **API Key**: Set your LLM API key, for instance for ChatGPT by assigning it to the `OPENAI_API_KEY` environment variable.
 
 # Installation Options
 
 You can choose between two setup methods based on your needs:
 
-1) **LL-Mesh Services Only**: For users who only need the core LL-Mesh services, this option allows for a straightforward `pip` installation without example applications, enabling quick access to core functionalities.
-2) **Full Example Setup**: Ideal for those looking to explore the full capabilities of LL-Mesh, this setup includes example applications and tools, along with necessary dependencies and configuration steps to get the complete environment up and running.
+1) **LAT-Mesh Services Only**: For users who only need the core LAT-Mesh services, this option allows for a straightforward `pip` installation without example applications, enabling quick access to core functionalities.
+2) **Full Example Setup**: Ideal for those looking to explore the full capabilities of LAT-Mesh, this setup includes example applications and tools, along with necessary dependencies and configuration steps to get the complete environment up and running.
 
 ---
 
-## Option 1: Install LL-Mesh Services Only
+## Option 1: Install LAT-Mesh Services Only
 
-If you only need the core LL-Mesh services without the example applications, you can install them directly via `pip`:
+If you only need the core LAT-Mesh services without the example applications, you can install them directly via `pip`:
 
   ```bash
   pip install 'llmesh[all]'
@@ -31,7 +31,7 @@ After installation, refer to the [Usage Guide](https://github.com/HewlettPackard
 ---
 
 ## Option 2: Full Example Setup
-If you want to install the full LL-Mesh setup, including example applications, follow these steps:
+If you want to install the full LAT-Mesh setup, including example applications, follow these steps:
 
 ### Step 1: Clone the Repository
 
