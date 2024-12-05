@@ -1,6 +1,6 @@
 # Usage Guide
 
-This guide provides detailed instructions on how to use the services provided by the LL-Mesh platform, both from code and through examples that demonstrate how to create your first tool.
+This guide provides detailed instructions on how to use the services provided by the LAT-Mesh platform, both from code and through examples that demonstrate how to create your first tool.
 
 ## Prerequisites
 
@@ -8,7 +8,7 @@ Before proceeding, ensure that you have completed all installation steps and tha
 
 ## Using Library Services
 
-LL-Mesh provides a self-service platform with several packages designed to meet various needs:
+LAT-Mesh provides a self-service platform with several packages designed to meet various needs:
 
 - **System Package:** Includes services for managing tools on both the client and server sides, as well as utilities like logging.
 - **Chat Package:** Offers services for creating chat applications, including prompt management, LLM model integration, and memory handling.
@@ -58,11 +58,11 @@ You can find more info about the platform services in [Software Architecture](ht
 
 ## Running the Examples to create a Mesh of LLM Tools 
 
-We have developed a series of web applications and tools, complete with examples, to demonstrate the capabilities of LL-Mesh.
+We have developed a series of web applications and tools, complete with examples, to demonstrate the capabilities of LAT-Mesh.
 
 ### Web Applications:
 
-- **Chatbot (examples/app_chatbot):** This chatbot is capable of reasoning and invoking the appropriate LLM tools to perform specific actions. You can configure the chatbot using files that define the LL-Mesh platform services, project settings, toolkit, and memory configurations. The web app orchestrates both local and remote LLM tools, allowing them to define their own HTML interfaces, which support the presentation of text, images, and code.
+- **Chatbot (examples/app_chatbot):** This chatbot is capable of reasoning and invoking the appropriate LLM tools to perform specific actions. You can configure the chatbot using files that define the LAT-Mesh platform services, project settings, toolkit, and memory configurations. The web app orchestrates both local and remote LLM tools, allowing them to define their own HTML interfaces, which support the presentation of text, images, and code.
 
 - **Admin Panel (examples/app_backpanel):** The admin panel enables the configuration of basic LLM tools to perform actions via LLM calls. It allows you to set the system prompt, select the LLM model, and define the LLM tool interface, simplifying the process of configuring LLM tool interfaces.
 
