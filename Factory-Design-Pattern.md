@@ -1,8 +1,8 @@
-The Factory Design Pattern is a crucial part of the LL-Mesh platform's architecture, enabling a standardized and scalable approach to creating instances of various services. This pattern abstracts the complexity of object creation, making it easier to manage and extend the platform's capabilities.
+The Factory Design Pattern is a crucial part of the LAT-Mesh platform's architecture, enabling a standardized and scalable approach to creating instances of various services. This pattern abstracts the complexity of object creation, making it easier to manage and extend the platform's capabilities.
 
 ## Overview
 
-The Factory Design Pattern is a creational design pattern that provides an interface for creating objects in a superclass but allows subclasses to alter the type of objects that will be created. This approach is particularly useful in a platform like LL-Mesh, where multiple types of services (e.g., chat models, agents, RAG services) need to be instantiated based on configuration parameters.
+The Factory Design Pattern is a creational design pattern that provides an interface for creating objects in a superclass but allows subclasses to alter the type of objects that will be created. This approach is particularly useful in a platform like LAT-Mesh, where multiple types of services (e.g., chat models, agents, RAG services) need to be instantiated based on configuration parameters.
 
 ## Example: ChatModel Factory
 
