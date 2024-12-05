@@ -1,6 +1,6 @@
 # Contribution Guidelines
 
-Thank you for considering contributing to LL-Mesh! We value the contributions of our community and are excited to welcome new ideas, improvements, and enhancements. There are several ways you can contribute to our project:
+Thank you for considering contributing to LAT-Mesh! We value the contributions of our community and are excited to welcome new ideas, improvements, and enhancements. There are several ways you can contribute to our project:
 
 ## 1. Contributing to the Self-Serve Platform
 
@@ -30,4 +30,4 @@ Thank you for considering contributing to LL-Mesh! We value the contributions of
 
 We appreciate all contributions, big or small, and are committed to providing a welcoming and collaborative environment. Please adhere to our code of conduct and respect fellow contributors. Your efforts help us build a better platform and a stronger community.
 
-Thank you for contributing to LL-Mesh! If you have any questions or need assistance with your contribution, please reach out to the project maintainers. We’re here to help!
+Thank you for contributing to LAT-Mesh! If you have any questions or need assistance with your contribution, please reach out to the project maintainers. We’re here to help!
