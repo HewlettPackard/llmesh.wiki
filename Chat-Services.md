@@ -1,4 +1,4 @@
-The LL-Mesh platform's chat services provide all the necessary tools to create a robust chat application utilizing Large Language Models (LLMs). These services handle 
+The LAT-Mesh platform's chat services provide all the necessary tools to create a robust chat application utilizing Large Language Models (LLMs). These services handle 
 - [Model Management](https://github.com/HewlettPackard/llmesh/wiki/Chat-Services#chat-model)
 - [Memory Management](https://github.com/HewlettPackard/llmesh/wiki/Chat-Services#chat-memory)
 - [Prompt Rendering](https://github.com/HewlettPackard/llmesh/wiki/Chat-Services#prompt-rendering)
@@ -130,7 +130,7 @@ else:
 
 ## Message Management
 
-The message management service in LL-Mesh allows for the serialization and deserialization of messages, which is crucial for converting between different data formats and ensuring compatibility with various components of the chat system. The service supports converting dictionaries of strings into message objects and vice versa, using the Factory Design Pattern for flexibility and ease of use.
+The message management service in LAT-Mesh allows for the serialization and deserialization of messages, which is crucial for converting between different data formats and ensuring compatibility with various components of the chat system. The service supports converting dictionaries of strings into message objects and vice versa, using the Factory Design Pattern for flexibility and ease of use.
 
 ### Example: Message Management with LangChainPrompts
 
