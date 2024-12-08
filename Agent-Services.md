@@ -1,4 +1,4 @@
-The LAT-Mesh platform's agents service offers two architectural options: **Star** and **Snowflake**.
+The LLM Agentic Tool Mesh platform's agents service offers two architectural options: **Star** and **Snowflake**.
 
 In the **Star** architecture, a central Reasoning Engine powered by an LLM orchestrates various tools. This setup enables a single chatbot agent to manage and execute tasks using a suite of individual tools, providing centralized control and streamlined management.
 
@@ -16,7 +16,7 @@ All these services are implemented following the [Factory Design Pattern](https:
 
 ## Tool Repository
 
-The tool repository service in LAT-Mesh allows for the storage and retrieval of tools along with their associated metadata. This service is crucial for managing a collection of tools that can be used by various agents within the platform. It supports adding tools with metadata and retrieving them based on specific criteria. The service is built using the Factory Design Pattern, ensuring flexibility and ease of use.
+The tool repository service in LLM Agentic Tool Mesh allows for the storage and retrieval of tools along with their associated metadata. This service is crucial for managing a collection of tools that can be used by various agents within the platform. It supports adding tools with metadata and retrieving them based on specific criteria. The service is built using the Factory Design Pattern, ensuring flexibility and ease of use.
 
 ### Example: Tool Repository with LangChainStructured
 
@@ -66,7 +66,7 @@ else:
 
 ## Reasoning Engine
 
-The reasoning engine in LAT-Mesh extends the chat capabilities by orchestrating tools and managing the interaction between the LLM and various tools. It is central to creating intelligent, context-aware responses by integrating LLMs with a dynamically loaded suite of tools. This service supports running, clearing, and configuring the reasoning engine's memory and tools.
+The reasoning engine in LLM Agentic Tool Mesh extends the chat capabilities by orchestrating tools and managing the interaction between the LLM and various tools. It is central to creating intelligent, context-aware responses by integrating LLMs with a dynamically loaded suite of tools. This service supports running, clearing, and configuring the reasoning engine's memory and tools.
 
 ![agents_2](https://github.com/user-attachments/assets/eafb9e9c-ae29-469b-8029-1d42d931eaae)
 
@@ -122,7 +122,7 @@ else:
 
 ## Task Force
 
-The Task Force Multi-Agents service in LAT-Mesh allows for the orchestration of complex tasks through a network of agents. You can define a planning methodology—such as using an LLM to plan a sequence of tasks—and specify what each task needs to accomplish through prompting. Each task can be assigned to an agent, which can leverage multiple tools, and the behavior of each agent can be further refined through prompts.
+The Task Force Multi-Agents service in LLM Agentic Tool Mesh allows for the orchestration of complex tasks through a network of agents. You can define a planning methodology—such as using an LLM to plan a sequence of tasks—and specify what each task needs to accomplish through prompting. Each task can be assigned to an agent, which can leverage multiple tools, and the behavior of each agent can be further refined through prompts.
 
 ### Example: Task Force with CrewAIMultiAgent
 
