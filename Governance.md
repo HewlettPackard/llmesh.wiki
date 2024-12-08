@@ -1,6 +1,6 @@
 # Federated Governance and Standards
 
-In the LAT-Mesh platform, the management of LLM tools is decentralized, allowing for flexibility and innovation. However, to ensure that this decentralization does not compromise the platform's integrity, LAT-Mesh implements a unified framework of governance policies and standards. This federated governance approach is designed to maintain consistency, ethical integrity, and overall quality across the platform.
+In the LLM Agentic Tool Mesh platform, the management of LLM tools is decentralized, allowing for flexibility and innovation. However, to ensure that this decentralization does not compromise the platform's integrity, LLM Agentic Tool Mesh implements a unified framework of governance policies and standards. This federated governance approach is designed to maintain consistency, ethical integrity, and overall quality across the platform.
 
 ## Key Principles of Federated Governance
 
@@ -12,8 +12,8 @@ In the LAT-Mesh platform, the management of LLM tools is decentralized, allowing
 
 ## Governance Policies and Standards Repository
 
-To support this governance framework, LAT-Mesh includes a dedicated folder containing text files that outline the various policies and standards currently in place. These documents cover essential areas such as LLM Model usage, RAG (Retrieval-Augmented Generation) processes, and more.
+To support this governance framework, LLM Agentic Tool Mesh includes a dedicated folder containing text files that outline the various policies and standards currently in place. These documents cover essential areas such as LLM Model usage, RAG (Retrieval-Augmented Generation) processes, and more.
 
 ## Current State and Future Vision
 
-At present, these policies serve as guidelines that help shape the development and use of tools within the LAT-Mesh platform. While they are currently used primarily for design purposes, there is potential for these standards to be integrated into future services, where they could automatically check the compliance of tools created with the library.
+At present, these policies serve as guidelines that help shape the development and use of tools within the LLM Agentic Tool Mesh platform. While they are currently used primarily for design purposes, there is potential for these standards to be integrated into future services, where they could automatically check the compliance of tools created with the library.
