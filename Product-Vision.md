@@ -10,7 +10,7 @@ By focusing on collaboration, usability, and ethical architecture, we aim to lea
 
 ## Core Principles
 
-LAT-Mesh platform is built on three foundational principles:
+LLM Agentic Tool Mesh platform is built on three foundational principles:
 
 1. **Team-Centric Collaborative Framework**: We prioritize collaborative efforts over individual achievements to enhance team synergy and productivity.
 
@@ -22,7 +22,7 @@ We have elaborated on these principles in several blog posts on the HPE Develope
 
 ## Our Solution
 
-We realize these principles through the capabilities of LAT-Mesh, featuring a robust self-service infrastructure platform that empowers teams to independently develop, deploy, and manage their web applications and tools based on Gen AI. Athon allows users to build these tools with Low or No Coding, simplifying the complexities of underlying libraries like LangChain, Hugging Face, and LLaMA Index. Our approach, unlike many open-source libraries, emphasizes generality and user-centric design over the flexibility of coding, enabling even non-technical users to create tools in a descriptive manner.
+We realize these principles through the capabilities of LLM Agentic Tool Mesh, featuring a robust self-service infrastructure platform that empowers teams to independently develop, deploy, and manage their web applications and tools based on Gen AI. Athon allows users to build these tools with Low or No Coding, simplifying the complexities of underlying libraries like LangChain, Hugging Face, and LLaMA Index. Our approach, unlike many open-source libraries, emphasizes generality and user-centric design over the flexibility of coding, enabling even non-technical users to create tools in a descriptive manner.
 
 ![vision_2](https://github.com/user-attachments/assets/e709fcd5-e7ab-4d52-943a-6733b420297d)
 
@@ -30,13 +30,13 @@ Each function in our library is implemented using the [Factory Design Pattern](h
 
 ![factory_new](https://github.com/user-attachments/assets/e0578853-bbcc-47ed-87c1-cf01f0c27d19)
 
-LAT-Mesh also provides orchestration services, such as an [LLM Reasoning Engine](https://github.com/HewlettPackard/llmesh/wiki/Agent-Services#reasoning-engine) that intelligently routes user requests to the appropriate tools based on their descriptions. This allows for the seamless transformation of any code into a tool by applying a decorator on top of the entry function. It ensures the interoperability and integration of multiple LLM tools within a broader ecosystem, where both developers and non-technical colleagues can collaborate to share their expertise, driving efficiency across teams and the organization.
+LLM Agentic Tool Mesh also provides orchestration services, such as an [LLM Reasoning Engine](https://github.com/HewlettPackard/llmesh/wiki/Agent-Services#reasoning-engine) that intelligently routes user requests to the appropriate tools based on their descriptions. This allows for the seamless transformation of any code into a tool by applying a decorator on top of the entry function. It ensures the interoperability and integration of multiple LLM tools within a broader ecosystem, where both developers and non-technical colleagues can collaborate to share their expertise, driving efficiency across teams and the organization.
 
 ![mesh_new](https://github.com/user-attachments/assets/cba420f0-9ae2-4744-81fc-b36da6fb2016)
 
 ## Ethical and Responsible AI
 
-At LAT-Mesh, we are deeply committed to ethical AI practices, guided by the HPE AI Ethics Principles. Our platform is designed to minimize biases and ensure ethical compliance, fostering environments that encourage diverse perspectives and promote responsible AI usage.
+At LLM Agentic Tool Mesh, we are deeply committed to ethical AI practices, guided by the HPE AI Ethics Principles. Our platform is designed to minimize biases and ensure ethical compliance, fostering environments that encourage diverse perspectives and promote responsible AI usage.
 
 While the management of LLM tools operates in a decentralized manner, the self-service infrastructure platform architecture provides a unified framework for [Governance Policies and Standards](https://github.com/HewlettPackard/llmesh/wiki/Governance). This ensures consistency, ethical integrity, and high-quality performance across the platform. Federated governance plays a crucial role in balancing innovation with rigorous standards for security, privacy, and compliance.
 
@@ -45,4 +45,4 @@ While the management of LLM tools operates in a decentralized manner, the self-s
 - [The transformative impact of generative AI on Telco products](https://developer.hpe.com/blog/the-transformative-impact-of-generative-ai-on-telco-products/)
 - [HPE Athonet LLM Platform: From personal assistant to collaborative corporate tool](https://developer.hpe.com/blog/hpe-athonet-llm-platform-first-pillar-from-personal-assistant-to-collaborative-corporate-tool/)
 - [HPE Athonet LLM Platform: Driving users toward peak Flow efficiency](https://developer.hpe.com/blog/hpe-athonet-llm-platform-driving-users-towards-peak-flow-efficiency/) 
-- [HPE Athonet LLM Platform: Divide et impera, designing the LAT-Mesh](https://developer.hpe.com/blog/hpe-athonet-llm-platform-divide-et-impera-designing-the-ll-mesh/)
+- [HPE Athonet LLM Platform: Divide et impera, designing the LLM Agentic Tool Mesh](https://developer.hpe.com/blog/hpe-athonet-llm-platform-divide-et-impera-designing-the-ll-mesh/)
