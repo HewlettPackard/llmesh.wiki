@@ -11,5 +11,5 @@ For more detailed information on specific utilities and services, please refer t
 - [Agent Services](https://github.com/HewlettPackard/llmesh/wiki/Agent-Services)
 - [RAG Services](https://github.com/HewlettPackard/llmesh/wiki/RAG-Guide)
 
-![home](https://github.com/user-attachments/assets/6c59d461-9878-4fe9-a085-8f019fa6e3ef)
+![mesh](https://github.com/user-attachments/assets/4421c07d-12ee-43b2-9b52-f97e7572ade5)
 
