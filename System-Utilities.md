@@ -189,7 +189,7 @@ Tool management services are a crucial part of the LLM Agentic Tool Mesh platfor
 
 2. **Execution Phase:** In this phase, the server can invoke the tool using the arguments specified in the manifest. This can be done either through a chat interface or directly via the provided user interface, if available. The tool's execution is guided by the metadata defined during the discovery phase, ensuring that it operates as intended and returns the expected results.
 
-![tools](https://github.com/user-attachments/assets/fd794dea-db0d-479e-b4bf-2bd8691b381a)
+![tools](https://github.com/user-attachments/assets/4ce075e3-65f0-422b-a4bd-8d0d36eff02e)
 
 ### Tool Client Service
 
