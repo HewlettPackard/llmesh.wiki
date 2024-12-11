@@ -4,7 +4,7 @@ In the **Star** architecture, a central Reasoning Engine powered by an LLM orche
 
 The **Snowflake** architecture expands on the Star model by introducing multiple LLM-equipped agents. These agents collaborate, sharing resources and tasks, which enhances the system's ability to handle complex operations. This distributed approach significantly improves performance through cooperative task execution.
 
-![multiagents](https://github.com/user-attachments/assets/4156114b-4f62-4959-8bfe-f02143bb9e58)
+![multiagents](https://github.com/user-attachments/assets/4e4600b7-eaf9-4352-abaa-9891a394d113)
 
 Agent Services handle
 
