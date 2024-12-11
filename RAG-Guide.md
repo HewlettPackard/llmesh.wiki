@@ -27,7 +27,7 @@ The injection process involves preparing and integrating data into a storage sys
 - **Storage Injection:** Inject the transformed data into the selected storage solution, such as a vector database.
 - **Adaptation:** Further adapt the data as needed, for example by chunking it into smaller pieces. This ensures that the data is optimized for efficient retrieval and can be accessed in a standardized format during the generation process.
 
-![rag_1](https://github.com/user-attachments/assets/a5342c8a-32cb-4f9d-8602-ce50242e87fb)
+![ingestion](https://github.com/user-attachments/assets/9514efd2-fce2-4f14-a2a8-2dd613839255)
 
 ## Retrieval Process
 
@@ -45,7 +45,7 @@ Once the data has been injected and is ready for use, the retrieval process focu
 
 - **Data Expansion:** Expand the retrieved data chunks by section or sentences to provide a more comprehensive and contextually relevant set of information for the language model to use. This step is essential for generating outputs that accurately reflect the intended context and nuances of the input query.
 
-![rag_2](https://github.com/user-attachments/assets/d87be32c-5f70-4ef6-8629-91d950f0c24b)
+![retrieve](https://github.com/user-attachments/assets/493cc50a-30a2-4ed5-81e6-a53cd7f0689f)
 
 ## Data Extraction
 
