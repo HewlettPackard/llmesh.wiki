@@ -15,7 +15,7 @@ LLM Agentic Tool Mesh empowers users to create tools and web applications using 
 
 This simplicity not only helps technical teams but also enables non-technical teams to develop tools related to their domain expertise. The platform then allows for the creation of a "Mesh" of these Gen AI tools, providing orchestration capabilities through an agentic Reasoning Engine based on Large Language Models (LLMs). This orchestration ensures that all tools work together seamlessly, enhancing overall functionality and efficiency across the organization.
 
-![home](https://github.com/user-attachments/assets/d36b7c91-aa96-451a-b101-2a23f78f4daa)
+![mesh](https://github.com/user-attachments/assets/5ff21f3c-097e-4e17-95d4-ae73a47076cd)
 
 ## Quick Links
 
