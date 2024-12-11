@@ -4,6 +4,8 @@ The Factory Design Pattern is a crucial part of the LLM Agentic Tool Mesh platfo
 
 The Factory Design Pattern is a creational design pattern that provides an interface for creating objects in a superclass but allows subclasses to alter the type of objects that will be created. This approach is particularly useful in a platform like LLM Agentic Tool Mesh, where multiple types of services (e.g., chat models, agents, RAG services) need to be instantiated based on configuration parameters.
 
+![factory_new](https://github.com/user-attachments/assets/8683b056-ffe4-4b40-90dd-4f54dcebec0a)
+
 ## Example: ChatModel Factory
 
 The `ChatModel` class is a prime example of the Factory Design Pattern in action within Athon. It allows the creation of different chat model instances based on the configuration provided.
