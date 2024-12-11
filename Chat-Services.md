@@ -4,7 +4,7 @@ The LLM Agentic Tool Mesh platform's chat services provide all the necessary too
 - [Prompt Rendering](https://github.com/HewlettPackard/llmesh/wiki/Chat-Services#prompt-rendering)
 - [Message Processing](https://github.com/HewlettPackard/llmesh/wiki/Chat-Services#message-management)
 
-![chat](https://github.com/user-attachments/assets/cd8001e3-ae53-422a-b821-a6569d6d2350)
+![chat](https://github.com/user-attachments/assets/5120bac7-9fab-4997-a7ee-4e171b79f4f6)
 
 All these services are implemented following the [Factory Design Pattern](https://github.com/HewlettPackard/llmesh/wiki/Factory-Design-Pattern). Configuration settings and details of the general service can be found in the abstract base class, while instance-specific settings and results are documented within each specific implementation file.
 
