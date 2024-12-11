@@ -4,7 +4,7 @@ In the **Star** architecture, a central Reasoning Engine powered by an LLM orche
 
 The **Snowflake** architecture expands on the Star model by introducing multiple LLM-equipped agents. These agents collaborate, sharing resources and tasks, which enhances the system's ability to handle complex operations. This distributed approach significantly improves performance through cooperative task execution.
 
-![agents_1](https://github.com/user-attachments/assets/2468e214-0541-4b8e-ade2-f71f4c3a7af3)
+![multiagents](https://github.com/user-attachments/assets/4156114b-4f62-4959-8bfe-f02143bb9e58)
 
 Agent Services handle
 
@@ -68,7 +68,7 @@ else:
 
 The reasoning engine in LLM Agentic Tool Mesh extends the chat capabilities by orchestrating tools and managing the interaction between the LLM and various tools. It is central to creating intelligent, context-aware responses by integrating LLMs with a dynamically loaded suite of tools. This service supports running, clearing, and configuring the reasoning engine's memory and tools.
 
-![agents_2](https://github.com/user-attachments/assets/eafb9e9c-ae29-469b-8029-1d42d931eaae)
+![reasoning](https://github.com/user-attachments/assets/6332dff5-e1d7-4c53-bac3-ee2e820e7bed)
 
 ### Example: Reasoning Engine with LangChainForOpenAI
 
