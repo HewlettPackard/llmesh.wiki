@@ -6,7 +6,7 @@ This step-by-step guide will walk you through the process of setting up the LLM 
 
 ### General Requirements
 
-- **Python Version**: LLM Agentic Tool Mesh requires Python ^3.11.8. Ensure you have the correct version installed, which can be downloaded from the [official Python website](https://www.python.org/downloads/release/python-3118/).
+- **Python Version**: LLM Agentic Tool Mesh requires Python ^3.11.9. Ensure you have the correct version installed, which can be downloaded from the [official Python website](https://www.python.org/downloads/release/python-3118/).
 - **API Key**: Set your LLM API key, for instance for ChatGPT by assigning it to the `OPENAI_API_KEY` environment variable.
 
 # Installation Options
