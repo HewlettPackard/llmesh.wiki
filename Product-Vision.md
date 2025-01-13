@@ -40,9 +40,13 @@ At LLM Agentic Tool Mesh, we are deeply committed to ethical AI practices, guide
 
 While the management of LLM tools operates in a decentralized manner, the self-service infrastructure platform architecture provides a unified framework for [Governance Policies and Standards](https://github.com/HewlettPackard/llmesh/wiki/Governance). This ensures consistency, ethical integrity, and high-quality performance across the platform. Federated governance plays a crucial role in balancing innovation with rigorous standards for security, privacy, and compliance.
 
-## References
+## Blog Posts
 
 - [The transformative impact of generative AI on Telco products](https://developer.hpe.com/blog/the-transformative-impact-of-generative-ai-on-telco-products/)
 - [HPE Athonet LLM Platform: From personal assistant to collaborative corporate tool](https://developer.hpe.com/blog/hpe-athonet-llm-platform-first-pillar-from-personal-assistant-to-collaborative-corporate-tool/)
 - [HPE Athonet LLM Platform: Driving users toward peak Flow efficiency](https://developer.hpe.com/blog/hpe-athonet-llm-platform-driving-users-towards-peak-flow-efficiency/) 
 - [HPE Athonet LLM Platform: Divide et impera, designing the LLM Agentic Tool Mesh](https://developer.hpe.com/blog/hpe-athonet-llm-platform-divide-et-impera-designing-the-ll-mesh/)
+- [LLM Agentic Tool Mesh: Democratizing Gen AI through open source innovation](https://developer.hpe.com/blog/ll-mesh-democratizing-gen-ai-through-open-source-innovation-1/)
+- [LLM Agentic Tool Mesh: Exploring chat service and factory design pattern](https://developer.hpe.com/blog/ll-mesh-exploring-chat-service-and-factory-design-pattern/)
+- [LLM Agentic Tool Mesh: Harnessing agent services and multi-agent AI for next-level Gen AI](https://developer.hpe.com/blog/llm-agentic-tool-mesh-harnessing-agent-services-and-multi-agent-ai-for-next-level-gen-ai/)
+- [LLM Agentic Tool Mesh: Empowering Gen AI with Retrieval-Augmented Generation (RAG)](https://developer.hpe.com/blog/llm-agentic-tool-mesh-empowering-gen-ai-with-retrieval-augmented-generation-rag/)
