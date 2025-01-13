@@ -59,6 +59,7 @@ This will create a new virtual environment in the directory `.venv` and activate
 Install the necessary project dependencies using Poetry:
 
 ```bash
+pip install poetry==1.8.5
 poetry install --all-extras
 ```
 
