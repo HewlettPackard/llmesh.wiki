@@ -56,6 +56,17 @@ else:
 
 You can find more info about the platform services in [Software Architecture](https://github.com/HewlettPackard/llmesh/wiki/Software-Architecture)
 
+## Running Notebooks:
+
+To explore and experiment with LLM Agentic Tool Mesh, we provide interactive Jupyter notebooks located in the `notebooks` directory:
+
+- **Platform Services (`notebooks/platform_services`):** This folder contains three notebooks that allow you to test key LLM functionalities:
+  - **Chat Service:** Try out basic conversational interactions with an LLM.
+  - **Retrieval-Augmented Generation (RAG) Service:** Experiment with retrieval-based techniques to improve LLM responses.
+  - **Agent Service:** Explore how the agent framework interacts with tools dynamically.
+
+- **Meta-Prompting (`notebooks/meta_prompting`):** This section contains a notebook that enables you to automatically create an **eCustomer Support Service Agent** using the **meta-prompting technique**. By providing an operational manual and a test case, you can generate and evaluate an agent’s accuracy in handling queries.
+
 ## Running the Examples to create a Mesh of LLM Tools 
 
 We have developed a series of web applications and tools, complete with examples, to demonstrate the capabilities of LLM Agentic Tool Mesh.
