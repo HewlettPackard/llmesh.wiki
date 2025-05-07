@@ -18,7 +18,7 @@ LLM Agentic Tool Mesh provides a self-service platform with several packages des
 You can install the relevant packages using pip from this repository:
 
 ```bash
-pip install 'llmesh[rag]'
+pip install 'agentic-python[rag]'
 ```
 
 Once installed, you can import and use the packages in your code. Below is an example that demonstrates how to initialize an LLM model and invoke it:
