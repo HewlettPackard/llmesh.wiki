@@ -23,7 +23,7 @@ You can choose between two setup methods based on your needs:
 If you only need the core LLM Agentic Tool Mesh services without the example applications, you can install them directly via `pip`:
 
   ```bash
-  pip install 'llmesh[all]'
+  pip install 'agentic-python[all]'
   ```
 
 After installation, refer to the [Usage Guide](https://github.com/HewlettPackard/llmesh/wiki/Usage#using-library-services) for instructions on using platform services.
