@@ -52,7 +52,7 @@ The configuration service allows tools and web applications to read and utilize 
 
 To illustrate how the `Config` class is used with a configuration file like the `tool_api` example, let's break down the example configuration file and discuss the placeholder replacement functionality.
 
-#### Example Configuration File (`examples/tool_api`)
+#### Example Configuration File (`src/platform/tool_api`)
 
 ```yaml
 webapp:
@@ -94,7 +94,7 @@ function:
 
 prompts:
   type: JinjaTemplate
-  environment: examples/tool_api/prompts
+  environment: arc/platform/tool_api/prompts
   templates:
     tool_description: tool_description.txt
     field_latitude_description: field_latitude_description.txt
@@ -102,7 +102,7 @@ prompts:
 
 logger:
   name: TEMPERATURE_FINDER
-  log_file: examples/tool_api/logs/temperature_finder.log
+  log_file: src/platform/tool_api/logs/temperature_finder.log
   level: DEBUG
 ```
 
