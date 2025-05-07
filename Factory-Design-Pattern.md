@@ -13,22 +13,25 @@ The `ChatModel` class is a prime example of the Factory Design Pattern in action
 The project structure is organized as follows:
 
 ```
-self_serve_platform/
+src/
 │
-└── chat/
-    │
-    ├── model.py  # The factory method that creates chat model instances
-    │
-    └── models/
+└── lib/
+    └── chat/
         │
-        ├── base.py  # The abstract base class for chat models
-        ├── langchain_chat_openai.py  # Implementation of OpenAI chat model
-        └── langchain_azure_chat_openai.py  # Implementation of Azure chat model
-        └── langchain_azure_chat_google_genai.py  # Implementation of Google Gemini chat model
-        └── langchain_azure_chat_antrophic.py  # Implementation of Antrophic chat model
-        └── langchain_azure_chat_mistralai.py  # Implementation of Mistral chat model
-        └── langchain_azure_chat_nvidia.py  # Implementation of Nvidia chat model
-        └── llamaindex_openai.py  # Implementation of OpenAI chat model with LLama Index
+        ├── model.py  # The factory method that creates chat model instances
+        │
+        └── models/
+            │
+            ├── base.py  # The abstract base class for chat models
+            ├── langchain
+                ├── chat_openai.py  # Implementation of OpenAI chat model
+                └── azure_chat_openai.py  # Implementation of Azure chat model
+                └── chat_google_genai.py  # Implementation of Google Gemini chat model
+                └── chat_antrophic.py  # Implementation of Antrophic chat model
+                └── chat_mistralai.py  # Implementation of Mistral chat model
+                └── chat_nvidia.py  # Implementation of Nvidia chat model
+            └── llamaindex
+                └── openai.py  # Implementation of OpenAI chat model with LLama Index
 ```
 
 ### The Factory Class: `ChatModel`
