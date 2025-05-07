@@ -60,12 +60,12 @@ You can find more info about the platform services in [Software Architecture](ht
 
 To explore and experiment with LLM Agentic Tool Mesh, we provide interactive Jupyter notebooks located in the `notebooks` directory:
 
-- **Platform Services (`notebooks/platform_services`):** This folder contains three notebooks that allow you to test key LLM functionalities:
+- **Platform Services (`src/notebooks/platform_services`):** This folder contains three notebooks that allow you to test key LLM functionalities:
   - **Chat Service:** Try out basic conversational interactions with an LLM.
   - **Retrieval-Augmented Generation (RAG) Service:** Experiment with retrieval-based techniques to improve LLM responses.
   - **Agent Service:** Explore how the agent framework interacts with tools dynamically.
 
-- **Meta-Prompting (`notebooks/meta_prompting`):** This section contains a notebook that enables you to automatically create an **eCustomer Support Service Agent** using the **meta-prompting technique**. By providing an operational manual and a test case, you can generate and evaluate an agent’s accuracy in handling queries.
+- **Meta-Prompting (`src/notebooks/meta_prompting`):** This section contains a notebook that enables you to automatically create an **eCustomer Support Service Agent** using the **meta-prompting technique**. By providing an operational manual and a test case, you can generate and evaluate an agent’s accuracy in handling queries.
 
 ## Running the Examples to create a Mesh of LLM Tools 
 
@@ -73,25 +73,25 @@ We have developed a series of web applications and tools, complete with examples
 
 ### Web Applications:
 
-- **Chatbot (examples/app_chatbot):** This chatbot is capable of reasoning and invoking the appropriate LLM tools to perform specific actions. You can configure the chatbot using files that define the LLM Agentic Tool Mesh platform services, project settings, toolkit, and memory configurations. The web app orchestrates both local and remote LLM tools, allowing them to define their own HTML interfaces, which support the presentation of text, images, and code.
+- **Chatbot (src/platform/app_chatbot):** This chatbot is capable of reasoning and invoking the appropriate LLM tools to perform specific actions. You can configure the chatbot using files that define the LLM Agentic Tool Mesh platform services, project settings, toolkit, and memory configurations. The web app orchestrates both local and remote LLM tools, allowing them to define their own HTML interfaces, which support the presentation of text, images, and code.
 
-- **Admin Panel (examples/app_backpanel):** The admin panel enables the configuration of basic LLM tools to perform actions via LLM calls. It allows you to set the system prompt, select the LLM model, and define the LLM tool interface, simplifying the process of configuring LLM tool interfaces.
+- **Admin Panel (src/platform/app_backpanel):** The admin panel enables the configuration of basic LLM tools to perform actions via LLM calls. It allows you to set the system prompt, select the LLM model, and define the LLM tool interface, simplifying the process of configuring LLM tool interfaces.
 
-- **Agentic Memory (examples/app_memory):** This application uses an LLM to categorize messages as either personal or project-related, storing them in the appropriate memory storage. Different chatbots can access and utilize the project memory, facilitating information sharing and collaboration within teams.
+- **Agentic Memory (src/platform/app_memory):** This application uses an LLM to categorize messages as either personal or project-related, storing them in the appropriate memory storage. Different chatbots can access and utilize the project memory, facilitating information sharing and collaboration within teams.
 
 ### Tools:
 
-- **Basic Cowriter (examples/tool_copywriter):** A tool that rewrites text, providing explanations for enhancements and changes.
+- **Basic Cowriter (src/platform/tool_copywriter):** A tool that rewrites text, providing explanations for enhancements and changes.
   
-- **Temperature Finder (examples/tool_api):** Fetches and displays the current temperature for a specified location by utilizing a public API.
+- **Temperature Finder (src/platform/tool_api):** Fetches and displays the current temperature for a specified location by utilizing a public API.
   
-- **Temperature Analyzer (examples/tool_analyzer):** Generates code using a language model to analyze historical temperature data and create visual charts for better understanding.
+- **Temperature Analyzer (src/platform/tool_analyzer):** Generates code using a language model to analyze historical temperature data and create visual charts for better understanding.
   
-- **Telco Expert (examples/tool_rag):** A RAG tool that provides quick and accurate access to 5G Specifications.
+- **Telco Expert (src/platform/tool_rag):** A RAG tool that provides quick and accurate access to 5G Specifications.
   
-- **OpenAPI Manager (examples/tool_agents):** A multi-agent tool that reads OpenAPI documentation and provides users with relevant information based on their queries.
+- **OpenAPI Manager (src/platform/tool_agents):** A multi-agent tool that reads OpenAPI documentation and provides users with relevant information based on their queries.
 
-You can run the tools and web applications individually or use the provided `run_examples.sh` script to run them all together. Once everything is started, you can access the chatbot app at [https://127.0.0.1:5001/](https://127.0.0.1:5001/) and the back panel at [https://127.0.0.1:5011/](https://127.0.0.1:5011/).
+You can run the tools and web applications individually or use the provided `src/infra/scripts/start_examples.sh` script to run them all together. Once everything is started, you can access the chatbot app at [https://127.0.0.1:5001/](https://127.0.0.1:5001/) and the back panel at [https://127.0.0.1:5011/](https://127.0.0.1:5011/).
 
 ### Configuring the LLM Model for Different Environments
 
@@ -133,7 +133,7 @@ Each tool or app configuration file, such as `examples/add_chatbot/config.yaml`,
 
 ```yaml
 chat:
-  type: LangChainForOpenAI  # Update to match the specific LLM environment
+  type: LangChainChatOpenAI  # Update to match the specific LLM environment
   system_prompt: $PROMPT{chat_system_prompt}
   model: 
     # Include the LLM model configuration details here
