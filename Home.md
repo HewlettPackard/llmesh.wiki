@@ -1,6 +1,14 @@
 # Welcome to the LLM Agentic Tool Mesh Wiki
 
-LLM Agentic Tool Mesh (nickname Athon) is a pioneering initiative by HPE Athonet aimed at democratizing Generative Artificial Intelligence (Gen AI). Our vision is to make Gen AI accessible and beneficial to a broader audience, enabling users from various backgrounds to leverage cutting-edge Gen AI technology effortlessly.
+LLM Agentic Tool Mesh is a pioneering initiative by HPE aimed at democratizing Generative Artificial Intelligence (Gen AI). Our vision is to make Gen AI accessible and beneficial to a broader audience, enabling users from various backgrounds to leverage cutting-edge Gen AI technology effortlessly.
+
+The project consists of two main components:
+
+* **Athon (agentic-python library):** A Python library that provides the core functions and abstractions required to build agentic applications. It serves as the foundation for creating, orchestrating, and managing Gen AI agents and workflows.
+
+* **Agentic Tool Mesh Platform:** A service-based platform built on top of the agentic-python library. It offers a complete ecosystem of tools, APIs, and infrastructure needed to deploy, operate, and scale Gen AI-driven applications in real-world environments.
+
+Together, these components form a flexible and extensible framework for building next-generation AI solutions with minimal friction.
 
 ## Understanding the Challenges
 
