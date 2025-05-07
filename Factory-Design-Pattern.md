@@ -14,24 +14,20 @@ The project structure is organized as follows:
 
 ```
 src/
-│
 └── lib/
     └── chat/
-        │
         ├── model.py  # The factory method that creates chat model instances
-        │
         └── models/
-            │
             ├── base.py  # The abstract base class for chat models
-            ├── langchain
-                ├── chat_openai.py  # Implementation of OpenAI chat model
-                └── azure_chat_openai.py  # Implementation of Azure chat model
-                └── chat_google_genai.py  # Implementation of Google Gemini chat model
-                └── chat_antrophic.py  # Implementation of Antrophic chat model
-                └── chat_mistralai.py  # Implementation of Mistral chat model
-                └── chat_nvidia.py  # Implementation of Nvidia chat model
-            └── llamaindex
-                └── openai.py  # Implementation of OpenAI chat model with LLama Index
+            ├── langchain/
+            │   ├── chat_openai.py         # Implementation of OpenAI chat model
+            │   ├── azure_chat_openai.py   # Implementation of Azure chat model
+            │   ├── chat_google_genai.py   # Implementation of Google Gemini chat model
+            │   ├── chat_anthropic.py      # Implementation of Anthropic chat model
+            │   ├── chat_mistralai.py      # Implementation of Mistral chat model
+            │   └── chat_nvidia.py         # Implementation of Nvidia chat model
+            └── llamaindex/
+                └── openai.py              # Implementation of OpenAI chat model with LlamaIndex
 ```
 
 ### The Factory Class: `ChatModel`
