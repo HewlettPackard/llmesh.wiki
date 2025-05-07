@@ -129,7 +129,7 @@ These changes should be made for all tools and applications. By default, they ar
 
 ### Example Changes for All Tools and Apps
 
-Each tool or app configuration file, such as `examples/add_chatbot/config.yaml`, can be updated similarly:
+Each tool or app configuration file, such as `src/platform/add_chatbot/config.yaml`, can be updated similarly:
 
 ```yaml
 chat:
