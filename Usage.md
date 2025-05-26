@@ -73,7 +73,8 @@ We have developed a series of web applications and tools, complete with examples
 
 ### Web Applications:
 
-- **Chatbot (src/platform/app_chatbot):** This chatbot is capable of reasoning and invoking the appropriate LLM tools to perform specific actions. You can configure the chatbot using files that define the LLM Agentic Tool Mesh platform services, project settings, toolkit, and memory configurations. The web app orchestrates both local and remote LLM tools, allowing them to define their own HTML interfaces, which support the presentation of text, images, and code.
+- **Orchestrator (src/platform/orchestrator)**: The orchestrator is an OpenAI-compatible backend that exposes its functionality via standard `/v1/chat/completions` and `/v1/models` endpoints. It can be integrated with tools like **OpenWebUI** by configuring a local API connection. Instead of listing generic model names, it dynamically exposes **configured projects as models**, allowing project-specific routing and tool access. Each project can define its tools, memory, and reasoning logic.  
+For a detailed breakdown of the architecture, see [docs/design/orchestrator/architecture.md](docs/design/orchestrator/architecture.md).
 
 - **Admin Panel (src/platform/app_backpanel):** The admin panel enables the configuration of basic LLM tools to perform actions via LLM calls. It allows you to set the system prompt, select the LLM model, and define the LLM tool interface, simplifying the process of configuring LLM tool interfaces.
 
