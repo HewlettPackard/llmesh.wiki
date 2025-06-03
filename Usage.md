@@ -82,7 +82,8 @@ For a detailed breakdown of the architecture, see [docs/design/orchestrator/arch
 
 ### Tools:
 
-- **Basic Cowriter (src/platform/tool_copywriter):** A tool that rewrites text, providing explanations for enhancements and changes.
+- **Chat Service (src/platform/chat):** An intelligent and adaptive chat tool assistant designed to provide helpful, context-aware responses.
+It supports multiple expert personas, such as technical specialists or playful characters, and maintains memory across interactions for a more personalized experience.
   
 - **Temperature Finder (src/platform/tool_api):** Fetches and displays the current temperature for a specified location by utilizing a public API.
   
@@ -92,7 +93,7 @@ For a detailed breakdown of the architecture, see [docs/design/orchestrator/arch
   
 - **OpenAPI Manager (src/platform/tool_agents):** A multi-agent tool that reads OpenAPI documentation and provides users with relevant information based on their queries.
 
-You can run the tools and web applications individually or use the provided `src/infra/scripts/start_examples.sh` script to run them all together. Once everything is started, you can access the chatbot app at [https://127.0.0.1:5001/](https://127.0.0.1:5001/) and the back panel at [https://127.0.0.1:5011/](https://127.0.0.1:5011/).
+You can run the tools and web applications individually or use the provided `src/infra/scripts/start_examples.sh` script to run them all together. Once everything is started, you can connect to the orchestrator endpoint at [https://127.0.0.1:5001/v1](https://127.0.0.1:5001/v1) and the back panel at [https://127.0.0.1:5011/](https://127.0.0.1:5011/).
 
 ### Configuring the LLM Model for Different Environments
 
